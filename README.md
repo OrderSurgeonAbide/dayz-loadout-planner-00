@@ -1,0 +1,4 @@
+# dayz-loadout-planner-00
+
+DayZ Loadout Planner — gear list builder
+Official site and downloads are linked in the repository About section.
